@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+# 编译产物（由 targets/Makefile 生成，不入库）
+2A/targets/ret2text
+2A/targets/ret2shellcode
+2A/targets/ret2syscall
+2A/targets/ret2libc1
+2A/targets/ret2libc2
+2A/targets/ret2libc3
+2A/targets/dlresolve
+
+# 本地交付物：报告、演示视频、打包脚本与产物（随课程网站提交，不进代码仓库）
+2A/report/
+2A/video/
+pack.sh
+dist/
